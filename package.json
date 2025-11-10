@@ -1,5 +1,5 @@
 {
-  "name": "server-user-mcp",
+  "name": "@iflow-mcp/slack-user-mcp",
   "version": "0.1.0",
   "description": "MCP server for interacting with Slack as a user",
   "license": "MIT",
